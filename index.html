@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0a0a33">
+<title>Pek Tugasan 2027 SK Satu Sultan Alam Shah</title>
+<meta name="description" content="Buka pek dan lihat kad tugasan guru bagi tahun 2027.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body data-skrin="masuk">
+<canvas id="langit" aria-hidden="true"></canvas>
+<div id="kerlip" aria-hidden="true"></div>
+<div id="sinar" aria-hidden="true"></div>
+<header>
+  <img src="img/logo.png" alt="" width="40" height="49">
+  <div><strong>SK Satu Sultan Alam Shah</strong><span>Buku Pengurusan 2027</span></div>
+  <nav>
+    <button id="bBunyi" aria-label="Matikan bunyi" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="off" d="m16 9.5 5 5m0-5-5 5"/></svg></button>
+    <button id="bBantu" aria-label="Cara guna"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M9.8 9.6a2.3 2.3 0 1 1 3.3 2.1c-.8.4-1.1.9-1.1 1.8M12 16.3v.1"/></svg></button>
+    <button id="bKeluar" aria-label="Keluar"><svg viewBox="0 0 24 24"><path d="M10 4.5H6a1.5 1.5 0 0 0-1.5 1.5v12A1.5 1.5 0 0 0 6 19.5h4M14.5 8l4 4-4 4M18 12H9.5"/></svg></button>
+  </nav>
+</header>
+<main>
+  <p id="umum" class="sr" aria-live="polite"></p>
+  <section id="sPek">
+    <h1 id="namaPek"></h1>
+    <div id="pentas">
+      <svg id="orbit" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
+      <div id="pek"><div id="dalam"></div><canvas id="cvPek"></canvas><i id="kilau"></i></div>
+    </div>
+    <form id="fMasuk" autocomplete="off">
+      <h1 class="tajuk">Pek Tugasan</h1>
+      <p class="tahun"><i></i><span>2027</span><i></i></p>
+      <label for="pin">Masukkan <b>4 digit terakhir IC</b> cikgu</label>
+      <div class="kotak"><input id="pin" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-describedby="ralat"><span></span><span></span><span></span><span></span></div>
+      <p id="ralat" role="alert"></p>
+      <button class="emas" id="bBuka" type="submit"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 6.8-1.2M12 14v2.5"/></svg><span>Buka pek saya</span></button>
+      <p class="garis"><span>Tahap kad</span></p>
+      <ul id="tahap"></ul>
+    </form>
+    <div id="aksiPek">
+      <button class="emas" id="bKoyak"><svg viewBox="0 0 24 24"><path d="M11 4.5 12.8 10l5.2 1.8-5.2 1.8L11 19l-1.8-5.4L4 11.8 9.2 10zM18.5 4v4M16.5 6h4"/></svg><span>Koyak pek</span></button>
+      <p>Atau leret di mana-mana arah</p>
+    </div>
+  </section>
+  <section id="sKad">
+    <h2 id="namaTahap"><i></i><span></span><i></i></h2>
+    <div id="dek"></div>
+    <button class="emas" id="bSeterus"><span></span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <p id="petua"></p>
+    <button id="bLangkau">Terus ke koleksi</button>
+  </section>
+  <section id="sKoleksi">
+    <h1 class="tajuk">Koleksi Tugasan</h1>
+    <p id="namaKol"></p>
+    <div id="tapis" role="group" aria-label="Tapis ikut bidang"></div>
+    <div id="grid"></div>
+    <p id="ringkas"></p>
+    <div id="aksiKol">
+      <button class="emas" id="bSimpan"><svg viewBox="0 0 24 24"><path d="M12 4.5v10M8 11l4 4 4-4M5 16v3.5h14V16"/></svg><span>Simpan koleksi</span></button>
+      <button class="kaca" id="bSalin">Salin senarai</button>
+      <button class="kaca" id="bSemula">Buka semula</button>
+    </div>
+  </section>
+</main>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="kilat" aria-hidden="true"></div>
+<dialog id="dBantu"><h2>Cara guna</h2><ol><li>Masukkan 4 digit terakhir IC cikgu.</li><li>Leret jari pada pek untuk koyakkannya.</li><li>Ketik kad atau leret ke kiri untuk kad seterusnya.</li><li>Lihat semua tugasan dalam koleksi.</li></ol><p>PIN tak menjadi atau tugasan tersilap? Hubungi pentadbir sekolah.</p><div><button class="kaca" id="bContoh">Cuba pek contoh</button><button class="emas" data-tutup>Faham</button></div></dialog>
+<dialog id="dKad"><button data-tutup aria-label="Tutup"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div></div></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
